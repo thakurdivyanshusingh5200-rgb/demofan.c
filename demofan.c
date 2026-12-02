@@ -1,12 +1,14 @@
 #include<stdio.h>
-void cal(int x)
+int cal()
 {
-    int cube =x*x*x;
-    printf("cube of no is :%d\n",cube);
-    
+    int x=10;
+    int y=5;
+    int z=x*y;
+    return z;
 }
 
 int main (){
-    cal(3.3);
+    int result = cal();
+    printf("%d",result);
     return 0;
 }
