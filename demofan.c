@@ -1,18 +1,12 @@
 #include<stdio.h>
-void cal()
+void cal(int x)
 {
-    int a;
-    printf("enter a number");
-    scanf("%d",&a);
-    if(a%2==0){
-        printf("even no :%d",a);
-    }
-    else{
-        printf("odd no :%d",a);
-    }
+    int cube =x*x*x;
+    printf("cube of no is :%d\n",cube);
+    
 }
 
 int main (){
-    cal();
+    cal(3.3);
     return 0;
 }
